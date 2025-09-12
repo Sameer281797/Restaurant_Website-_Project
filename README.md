@@ -8,7 +8,7 @@ A full-stack restaurant website built with **Django**, **Bootstrap**, and **Java
 
 - Dynamic menu and content using Django views and templates
 - Bootstrap-powered responsive layout
-- Contact or reservation form (if included)
+- Contact or reservation form
 - Static and media file handling
 - Modular and clean codebase with Django app structure
 
